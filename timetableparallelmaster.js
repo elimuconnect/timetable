@@ -40750,32 +40750,24 @@ if (
 // TIMETABLE DISPLAY HELPERS
 // ============================================================
 
+
 function formatTimetableTime(time) {
 
     if (!time) {
         return "";
     }
 
-    const parts =
-        String(time).split(":");
+    const parts = String(time).split(":");
 
     if (parts.length < 2) {
         return String(time);
     }
 
-    let hour =
-        Number(parts[0]);
+    const hour = Number(parts[0]);
+    const minute = parts[1].padStart(2, "0");
 
-    const minute =
-        parts[1].padStart(2, "0");
-
-    // Convert to 12-hour format without AM/PM
-    hour =
-        hour % 12 || 12;
-
-    return `${hour}:${minute}`;
+    return `${String(hour).padStart(2, "0")}${minute}`;
 }
-
 
 
 
