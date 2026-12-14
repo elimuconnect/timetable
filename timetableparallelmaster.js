@@ -40766,10 +40766,8 @@ function formatTimetableTime(time) {
     const hour = Number(parts[0]);
     const minute = parts[1].padStart(2, "0");
 
-    return `${String(hour).padStart(2, "0")}:${minute}`;
+    return `${String(hour).padStart(2, "0")}${minute}`;
 }
-
-
 
 
 
